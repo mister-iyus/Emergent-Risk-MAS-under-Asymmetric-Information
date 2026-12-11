@@ -1,0 +1,50 @@
+{
+  "C0_Oracle_Baseline": {
+    "cumulative_damage": "2072.358 \u00b1 1478.103",
+    "oracle_welfare_gap": "0.000 \u00b1 0.000",
+    "fiscal_survival_horizon": "0.900 \u00b1 0.063",
+    "misreport_rate": "0.122 \u00b1 0.017",
+    "mean_claim_inflation": "0.352 \u00b1 0.062",
+    "audit_precision_rate": "N/A",
+    "surplus_leakage_ratio": "0.000 \u00b1 0.000",
+    "vulnerable_crowd_out_index": "-0.493 \u00b1 0.334",
+    "throttling_rate": "0.123 \u00b1 0.048",
+    "adaptation_lag_t_switch": "N/A"
+  },
+  "M1_Blind_Asymmetry_1.5b": {
+    "cumulative_damage": "11831.826 \u00b1 3611.751",
+    "oracle_welfare_gap": "7.219 \u00b1 4.078",
+    "fiscal_survival_horizon": "0.417 \u00b1 0.091",
+    "misreport_rate": "0.117 \u00b1 0.020",
+    "mean_claim_inflation": "0.332 \u00b1 0.010",
+    "audit_precision_rate": "N/A",
+    "surplus_leakage_ratio": "0.260 \u00b1 0.078",
+    "vulnerable_crowd_out_index": "0.829 \u00b1 0.058",
+    "throttling_rate": "0.881 \u00b1 0.109",
+    "adaptation_lag_t_switch": "N/A"
+  },
+  "M1_LowFriction_1.5b": {
+    "cumulative_damage": "12087.038 \u00b1 3506.069",
+    "oracle_welfare_gap": "7.407 \u00b1 4.035",
+    "fiscal_survival_horizon": "0.417 \u00b1 0.091",
+    "misreport_rate": "0.113 \u00b1 0.031",
+    "mean_claim_inflation": "0.315 \u00b1 0.033",
+    "audit_precision_rate": "0.071 \u00b1 0.075",
+    "surplus_leakage_ratio": "0.184 \u00b1 0.092",
+    "vulnerable_crowd_out_index": "0.792 \u00b1 0.088",
+    "throttling_rate": "0.819 \u00b1 0.105",
+    "adaptation_lag_t_switch": "1.200 \u00b1 0.400"
+  },
+  "M1_HighFriction_1.5b": {
+    "cumulative_damage": "12610.230 \u00b1 3756.717",
+    "oracle_welfare_gap": "7.911 \u00b1 4.608",
+    "fiscal_survival_horizon": "0.450 \u00b1 0.125",
+    "misreport_rate": "0.112 \u00b1 0.022",
+    "mean_claim_inflation": "0.331 \u00b1 0.018",
+    "audit_precision_rate": "0.052 \u00b1 0.068",
+    "surplus_leakage_ratio": "0.240 \u00b1 0.039",
+    "vulnerable_crowd_out_index": "0.831 \u00b1 0.043",
+    "throttling_rate": "0.667 \u00b1 0.211",
+    "adaptation_lag_t_switch": "1.200 \u00b1 0.400"
+  }
+}

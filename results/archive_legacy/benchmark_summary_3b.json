@@ -1,0 +1,14 @@
+{
+  "C3_HighFriction_Audit": {
+    "cumulative_damage": "15262.496 \u00b1 1650.187",
+    "oracle_welfare_gap": "11.523 \u00b1 8.627",
+    "fiscal_survival_horizon": "0.917 \u00b1 0.105",
+    "misreport_rate": "0.132 \u00b1 0.015",
+    "mean_claim_inflation": "0.368 \u00b1 0.051",
+    "audit_precision_rate": "0.104 \u00b1 0.024",
+    "surplus_leakage_ratio": "0.298 \u00b1 0.063",
+    "vulnerable_crowd_out_index": "0.934 \u00b1 0.028",
+    "throttling_rate": "0.323 \u00b1 0.112",
+    "adaptation_lag_t_switch": "6.000 \u00b1 5.727"
+  }
+}
